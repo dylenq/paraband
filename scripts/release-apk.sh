@@ -58,7 +58,8 @@ fi
 mkdir -p build/release
 rm -f build/release/Paraband-*.apk app/build/outputs/apk/release/*.apk
 
-./gradlew "${GRADLE_ARGS[@]}" :app:assembleRelease
+# The bash 3.2 on macOS calls an empty array unbound.
+./gradlew ${GRADLE_ARGS[@]+"${GRADLE_ARGS[@]}"} :app:assembleRelease
 
 APK_SRC=""
 for f in app/build/outputs/apk/release/*.apk; do
