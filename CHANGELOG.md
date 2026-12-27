@@ -2,6 +2,19 @@
 
 All notable changes are listed here, in the style of Keep a Changelog.
 
+## 0.3.4 - 2026-12-27
+
+### Fixed
+
+- Equalizer APO files with decimal commas import correctly. Filters such as `Gain -2,5 dB` were skipped, and a comma in the preamp or Q was lost without a message.
+- Filters with units that touch the number, such as `1000Hz` or `3dB`, import instead of being skipped.
+- `Fc 1.000 Hz` and `Fc 1,000 Hz`, as Room EQ Wizard writes them, are read as 1000 Hz. `1.000 Hz` became 20 Hz before.
+- Frequencies Paraband can't read, such as `1 000 Hz` or `1 kHz`, are skipped and counted instead of becoming 20 Hz.
+- A bandwidth in octaves (`BW Oct 1`) sets the Q, and several preamp lines add up, as in Equalizer APO.
+- GraphicEQ files with decimal commas import.
+
+AutoEq files import the same as before.
+
 ## 0.3.3 - 2026-12-23
 
 ### Added

@@ -79,9 +79,9 @@ The screenshots come from an Android 17 arm64 emulator. `spike-tools/readme-scre
 
 ## Install
 
-1. Download `Paraband-0.3.3.apk` from the Releases page.
+1. Download `Paraband-0.3.4.apk` from the Releases page.
 2. Open it on your phone. Android asks you to allow installs from your browser or file manager ("unknown sources"). Play Protect may also show a notice about an app it has not seen before.
-3. Or install it from a computer with `adb install Paraband-0.3.3.apk`.
+3. Or install it from a computer with `adb install Paraband-0.3.4.apk`.
 
 Release 0.3.2 is the first one signed with the project's private release key. It installs over 0.3.1 and earlier, which used a test key, and keeps your settings and presets. A build from source has a different key and will not install over it. To check a downloaded APK, run `apksigner verify --print-certs` and compare the SHA-256 digest with `a54aae63917a6f6b5f968677143a2591ca847642a231f778c4c00434464d3697`.
 
